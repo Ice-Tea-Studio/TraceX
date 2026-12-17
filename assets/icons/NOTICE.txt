@@ -1,0 +1,91 @@
+whois.png / whois.svg
+Source: Lucide Icons (https://lucide.dev), icon name "globe"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+asn.png / asn.svg
+Source: Lucide Icons (https://lucide.dev), icon name "map"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+dns.png / dns.svg
+Source: Lucide Icons (https://lucide.dev), icon name "server"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+tls.png / tls.svg
+Source: Lucide Icons (https://lucide.dev), icon name "shield"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+subdomain.png / subdomain.svg
+Source: Lucide Icons (https://lucide.dev), icon name "network"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+portscan.png / portscan.svg
+Source: Lucide Icons (https://lucide.dev), icon name "radar"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+traceroute.png / traceroute.svg
+Source: Lucide Icons (https://lucide.dev), icon name "waypoints"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+pivot.png / pivot.svg
+Source: Lucide Icons (https://lucide.dev), icon name "share-2"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+fingerprint.png / fingerprint.svg
+Source: Lucide Icons (https://lucide.dev), icon name "fingerprint"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+gitid.png / gitid.svg
+Source: Lucide Icons (https://lucide.dev), icon name "users"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+idpivot.png / idpivot.svg
+Source: Lucide Icons (https://lucide.dev), icon name "user-round-search"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+mail.png / mail.svg
+Source: Lucide Icons (https://lucide.dev), icon name "mail"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+org.png / org.svg
+Source: Lucide Icons (https://lucide.dev), icon name "building-2"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+docmeta.png / docmeta.svg
+Source: Lucide Icons (https://lucide.dev), icon name "file-text"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+pubpaths.png / pubpaths.svg
+Source: Lucide Icons (https://lucide.dev), icon name "folder-tree"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+tech.png / tech.svg
+Source: Lucide Icons (https://lucide.dev), icon name "layers"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+geopath.png / geopath.svg
+Source: Lucide Icons (https://lucide.dev), icon name "map-pin"
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+Color: pure white (#FFFFFF) on transparent background
+
+mention.png / mention.svg
+Source: Lucide Icons (https://lucide.dev), icon name "at-sign"
+Note: "at-sign" is derived from Feather Icons and carries MIT terms in addition to Lucide ISC.
+License: ISC (https://github.com/lucide-icons/lucide/blob/main/LICENSE); Feather MIT for at-sign
+Color: pure white (#FFFFFF) on transparent background
+
